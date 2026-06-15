@@ -1,0 +1,92 @@
+digraph MBRReport {
+  graph [rankdir=TB, bgcolor="white"];
+  node [shape=plaintext];
+  edge [style=invis];
+
+  mbr [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE MBR</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Disco</B></TD><TD>/home/andhre/Proyecto1/discos/calificacion.mia</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_tamano</B></TD><TD>15728640 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_fecha_creacion</B></TD><TD>2026-06-14 18:58:33</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>mbr_dsk_signature</B></TD><TD>887782684</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>dsk_fit</B></TD><TD>F - First Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>sizeof(MBR)</B></TD><TD>169 bytes</TD></TR>
+    </TABLE>
+  >];
+
+  part0 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 1</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_status</B></TD><TD>0</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_type</B></TD><TD>P - Primaria</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_fit</B></TD><TD>W - Worst Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_start</B></TD><TD>169</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_s</B></TD><TD>3145728 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_name</B></TD><TD>Primaria1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_correlative</B></TD><TD>1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_id</B></TD><TD></TD></TR>
+    </TABLE>
+  >];
+
+  mbr -> part0;
+  part1 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 2</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_status</B></TD><TD>0</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_type</B></TD><TD>E - Extendida</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_fit</B></TD><TD>W - Worst Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_start</B></TD><TD>3145897</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_s</B></TD><TD>4194304 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_name</B></TD><TD>Extendida1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_correlative</B></TD><TD>2</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_id</B></TD><TD></TD></TR>
+    </TABLE>
+  >];
+
+  part0 -> part1;
+  ebr1_0 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>EBR 1</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Posición EBR</B></TD><TD>3145897</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_mount</B></TD><TD>0</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_fit</B></TD><TD>B - Best Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_start</B></TD><TD>3145927</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_s</B></TD><TD>1048576 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_next</B></TD><TD>4194503</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_name</B></TD><TD>Logica1</TD></TR>
+    </TABLE>
+  >];
+
+  part1 -> ebr1_0;
+  ebr1_1 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>EBR 2</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Posición EBR</B></TD><TD>4194503</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_mount</B></TD><TD>0</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_fit</B></TD><TD>W - Worst Fit</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_start</B></TD><TD>4194533</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_s</B></TD><TD>1048576 bytes</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_next</B></TD><TD>-1</TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>part_name</B></TD><TD>Logica2</TD></TR>
+    </TABLE>
+  >];
+
+  ebr1_0 -> ebr1_1;
+  part2 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 3</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Estado</B></TD><TD>Vacía</TD></TR>
+    </TABLE>
+  >];
+
+  ebr1_1 -> part2;
+  part3 [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="2" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>PARTICIÓN 4</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#D9EAF7"><B>Estado</B></TD><TD>Vacía</TD></TR>
+    </TABLE>
+  >];
+
+  part2 -> part3;
+}

@@ -1,0 +1,11 @@
+REPORTE FILE
+============
+
+Nombre: a.txt
+Ruta: /home/user/docs/a.txt
+Inodo: 9
+Tamaño: 80 bytes
+
+Contenido:
+----------
+01234567890123456789012345678901234567890123456789012345678901234567890123456789

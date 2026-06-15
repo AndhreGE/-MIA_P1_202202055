@@ -1,0 +1,11 @@
+REPORTE FILE
+============
+
+Nombre: archivo.txt
+Ruta: /home/script/prueba/archivo.txt
+Inodo: 10
+Tamaño: 20 bytes
+
+Contenido:
+----------
+01234567890123456789

@@ -1,0 +1,96 @@
+digraph LSReport {
+  graph [rankdir=TB, bgcolor="white"];
+  node [shape=plaintext];
+
+  ls [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="10" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE LS</B></FONT></TD></TR>
+      <TR><TD COLSPAN="10"><B>Disco:</B> /home/andhre/Proyecto1/discos/Disco2.mia</TD></TR>
+      <TR><TD COLSPAN="10"><B>Ruta:</B> /home</TD></TR>
+      <TR>
+        <TD BGCOLOR="#D9EAF7"><B>Permisos</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Owner</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Grupo</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Size</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Fecha creación</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Fecha mod.</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Hora mod.</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Tipo</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Inodo</B></TD>
+        <TD BGCOLOR="#D9EAF7"><B>Ruta</B></TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>0</TD>
+        <TD>2026-06-12 22:48:19</TD>
+        <TD>2026-06-12</TD>
+        <TD>22:48:43</TD>
+        <TD>Carpeta</TD>
+        <TD>2</TD>
+        <TD>/home</TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>0</TD>
+        <TD>2026-06-12 22:48:43</TD>
+        <TD>2026-06-12</TD>
+        <TD>22:48:43</TD>
+        <TD>Carpeta</TD>
+        <TD>3</TD>
+        <TD>/home/user</TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>0</TD>
+        <TD>2026-06-12 22:48:43</TD>
+        <TD>2026-06-12</TD>
+        <TD>23:27:35</TD>
+        <TD>Carpeta</TD>
+        <TD>4</TD>
+        <TD>/home/user/docs</TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>0</TD>
+        <TD>2026-06-12 22:48:43</TD>
+        <TD>2026-06-12</TD>
+        <TD>22:48:43</TD>
+        <TD>Carpeta</TD>
+        <TD>5</TD>
+        <TD>/home/user/docs/usac</TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>5</TD>
+        <TD>2026-06-12 23:25:41</TD>
+        <TD>2026-06-13</TD>
+        <TD>00:06:44</TD>
+        <TD>Archivo</TD>
+        <TD>6</TD>
+        <TD>/home/user/docs/a.txt</TD>
+      </TR>
+      <TR>
+        <TD>664</TD>
+        <TD>root</TD>
+        <TD>root</TD>
+        <TD>0</TD>
+        <TD>2026-06-12 23:27:35</TD>
+        <TD>2026-06-12</TD>
+        <TD>23:27:35</TD>
+        <TD>Archivo</TD>
+        <TD>7</TD>
+        <TD>/home/user/docs/vacio.txt</TD>
+      </TR>
+    </TABLE>
+  >];
+}

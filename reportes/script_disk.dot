@@ -1,0 +1,29 @@
+digraph DISKReport {
+  graph [rankdir=LR, bgcolor="white"];
+  node [shape=plaintext];
+
+  disk [label=<
+    <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="8">
+      <TR><TD COLSPAN="4" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>REPORTE DISK</B></FONT></TD></TR>
+      <TR><TD COLSPAN="4"><B>Disco:</B> /home/andhre/Proyecto1/discos/Disco2.mia</TD></TR>
+      <TR><TD COLSPAN="4"><B>Tamaño total:</B> 3072000 bytes</TD></TR>
+      <TR>
+        <TD BGCOLOR="#1F4E79"><FONT COLOR="white"><B>MBR</B><BR/>169 bytes<BR/>0.01%</FONT></TD>
+        <TD BGCOLOR="#D9EAF7"><FONT COLOR="black"><B>Primaria</B><BR/>Particion1<BR/>307200 bytes<br/>10.00%</FONT></TD>
+        <TD>
+          <TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+            <TR><TD COLSPAN="5" BGCOLOR="#F5B041"><B>Extendida</B><BR/>Extendida1<BR/>1024000 bytes<BR/>33.33%</TD></TR>
+            <TR>
+              <TD BGCOLOR="#F9E79F"><FONT COLOR="black"><B>EBR</B><BR/>30 bytes<BR/>0.00%</FONT></TD>
+              <TD BGCOLOR="#D5F5E3"><FONT COLOR="black"><B>Lógica</B><BR/>Logica1<BR/>204800 bytes<br/>6.67%</FONT></TD>
+              <TD BGCOLOR="#F9E79F"><FONT COLOR="black"><B>EBR</B><BR/>30 bytes<BR/>0.00%</FONT></TD>
+              <TD BGCOLOR="#D5F5E3"><FONT COLOR="black"><B>Lógica</B><BR/>Logica2<BR/>153600 bytes<br/>5.00%</FONT></TD>
+              <TD BGCOLOR="#F2F2F2"><FONT COLOR="black"><B>Libre</B><BR/>665540 bytes<BR/>21.66%</FONT></TD>
+            </TR>
+          </TABLE>
+        </TD>
+        <TD BGCOLOR="#F2F2F2"><FONT COLOR="black"><B>Libre</B><BR/>1740631 bytes<BR/>56.66%</FONT></TD>
+      </TR>
+    </TABLE>
+  >];
+}

@@ -1,0 +1,31 @@
+# ===============================
+# Script de prueba Proyecto 1
+# ===============================
+
+# Montar partición primaria
+mount -path="./discos/Disco2.mia" -name=Particion1
+
+# Iniciar sesión como root
+login -user=root -pass=123 -id=551A
+
+# Ver contenido de users.txt
+cat -file1="/users.txt"
+
+# Crear carpeta y archivo
+mkdir -p -path="/home/script/prueba"
+mkfile -path="/home/script/prueba/archivo.txt" -size=20 -r
+
+# Leer archivo creado
+cat -file1="/home/script/prueba/archivo.txt"
+
+# Generar reportes
+rep -id=551A -path="./reportes/script_mbr.png" -name=mbr
+rep -id=551A -path="./reportes/script_disk.png" -name=disk
+rep -id=551A -path="./reportes/script_sb.png" -name=sb
+rep -id=551A -path="./reportes/script_inode.png" -name=inode
+rep -id=551A -path="./reportes/script_block.png" -name=block
+rep -id=551A -path="./reportes/script_ls.png" -path_file_ls="/" -name=ls
+rep -id=551A -path="./reportes/script_file.txt" -path_file_ls="/home/script/prueba/archivo.txt" -name=file
+
+# Cerrar sesión
+logout
