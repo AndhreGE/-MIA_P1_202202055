@@ -70,6 +70,9 @@ func Execute(input string, reader *bufio.Reader) {
 	case "execute", "exec":
 		err = EXECUTE_SCRIPT(cmd, reader)
 
+	case "pause":
+		err = PAUSE(cmd, reader)
+
 	default:
 		err = fmt.Errorf("comando no reconocido: %s", cmd.Name)
 	}

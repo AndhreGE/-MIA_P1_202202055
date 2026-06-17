@@ -1,0 +1,107 @@
+# ============================================================
+# calificacion.smia
+# Proyecto 1 - Manejo e Implementacion de Archivos
+# Ejecutar desde una instancia limpia del programa:
+#   go run .
+#   execute -path="./scripts/calificacion.smia"
+#
+# Nota:
+# Este script asume que el primer mount genera el ID 551A.
+# Si tu ID cambia, reemplaza 551A por el ID que muestre mount.
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Crear disco virtual
+# ------------------------------------------------------------
+mkdisk -size=15 -unit=M -fit=FF -path="./discos/calificacion.mia"
+
+# ------------------------------------------------------------
+# 2. Crear particiones
+# ------------------------------------------------------------
+fdisk -size=3 -unit=M -type=P -fit=WF -path="./discos/calificacion.mia" -name=Primaria1
+fdisk -size=4 -unit=M -type=E -fit=WF -path="./discos/calificacion.mia" -name=Extendida1
+fdisk -size=1 -unit=M -type=L -fit=BF -path="./discos/calificacion.mia" -name=Logica1
+fdisk -size=1 -unit=M -type=L -fit=WF -path="./discos/calificacion.mia" -name=Logica2
+
+# ------------------------------------------------------------
+# 3. Montar particion primaria
+# ------------------------------------------------------------
+mount -path="./discos/calificacion.mia" -name=Primaria1
+
+# ------------------------------------------------------------
+# 4. Formatear particion como EXT2
+# ------------------------------------------------------------
+mkfs -type=full -id=551A
+
+# ------------------------------------------------------------
+# 5. Login con usuario root
+# ------------------------------------------------------------
+login -user=root -pass=123 -id=551A
+
+# ------------------------------------------------------------
+# 6. Ver users.txt inicial
+# ------------------------------------------------------------
+cat -file1="/users.txt"
+
+# ------------------------------------------------------------
+# 7. Administracion de grupos
+# ------------------------------------------------------------
+mkgrp -name=usuarios
+mkgrp -name=ventas
+mkgrp -name=qa
+
+# ------------------------------------------------------------
+# 8. Administracion de usuarios
+# ------------------------------------------------------------
+mkusr -user=user1 -pass=usuario -grp=usuarios
+mkusr -user=user2 -pass=clave123 -grp=qa
+chgrp -user=user1 -grp=ventas
+
+# Ver users.txt despues de grupos y usuarios
+cat -file1="/users.txt"
+
+# ------------------------------------------------------------
+# 9. Crear carpetas
+# ------------------------------------------------------------
+mkdir -p -path="/home/user/docs/usac"
+mkdir -p -path="/home/user/img"
+mkdir -p -path="/var/log"
+
+# ------------------------------------------------------------
+# 10. Crear archivos
+# ------------------------------------------------------------
+mkfile -size=80 -path="/home/user/docs/a.txt" -r
+mkfile -size=20 -path="/home/user/docs/b.txt" -r
+mkfile -path="/home/user/docs/vacio.txt" -r
+mkfile -size=35 -path="/var/log/sys.txt" -r
+
+# ------------------------------------------------------------
+# 11. Leer archivos con CAT
+# ------------------------------------------------------------
+cat -file1="/home/user/docs/a.txt"
+cat -file1="/home/user/docs/a.txt" -file2="/home/user/docs/b.txt" -file3="/var/log/sys.txt"
+
+# ------------------------------------------------------------
+# 12. Generar reportes principales
+# ------------------------------------------------------------
+rep -id=551A -path="./reportes/calif_mbr.png" -name=mbr
+rep -id=551A -path="./reportes/calif_disk.png" -name=disk
+rep -id=551A -path="./reportes/calif_sb.png" -name=sb
+rep -id=551A -path="./reportes/calif_bm_inode.txt" -name=bm_inode
+rep -id=551A -path="./reportes/calif_bm_block.txt" -name=bm_block
+rep -id=551A -path="./reportes/calif_inode.png" -name=inode
+rep -id=551A -path="./reportes/calif_block.png" -name=block
+rep -id=551A -path="./reportes/calif_file_users.txt" -path_file_ls="/users.txt" -name=file
+rep -id=551A -path="./reportes/calif_file_a.txt" -path_file_ls="/home/user/docs/a.txt" -name=file
+rep -id=551A -path="./reportes/calif_ls_root.png" -path_file_ls="/" -name=ls
+rep -id=551A -path="./reportes/calif_ls_home.png" -path_file_ls="/home" -name=ls
+rep -id=551A -path="./reportes/calif_ls_var.png" -path_file_ls="/var" -name=ls
+
+# ------------------------------------------------------------
+# 13. Logout
+# ------------------------------------------------------------
+logout
+
+# ============================================================
+# Fin del script de calificacion
+# ============================================================
